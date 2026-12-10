@@ -48,6 +48,7 @@ tdev() {
             tmux-windowizer "nvim" "nvim"
             tmux-windowizer "build"
             tmux-windowizer "test"
+            tmux-windowizer "deploy"
         else
             echo "fatal: session must have 1 window"
         fi
